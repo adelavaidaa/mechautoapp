@@ -1,21 +1,13 @@
 # Architecture
 
-How the main parts connect. Read this before adding a module or changing how
-parts talk to each other. Describe the shape, not every file.
+App.vue holds the active role, visible screen, cars and service requests.
+A role-specific menu and v-if select one view at a time. No router is used.
+The Vite build uses relative asset paths for the GitHub Pages project directory.
 
-## Parts
+The login form emits a role. Customer forms emit car and booking data to App.
+The workshop emits a request to advance its status. Customer and workshop
+lists read the same reactive array. The inventory is a separate read-only demo.
 
-TODO: one line per part: what it is responsible for.
-
-## How they connect
-
-TODO: who calls whom, and through what (HTTP, a function call, a queue, a file).
-
-## Data
-
-TODO: where data lives and who is allowed to change it.
-
-## What does not belong here
-
-How to start the project (docs/dev-environment.md) and why a choice was made
-(docs/decisions.md).
+sessionStorage keeps fictional records and the role across reloads in one tab.
+Logout removes the role and preserves the records for the next demo user.
+There is no server, real authentication, live parts catalog or notification service.

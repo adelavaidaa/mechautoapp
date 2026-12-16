@@ -1,21 +1,21 @@
-# State
+# MechAuto state
 
-The agent reads this file first, in every session. Keep it short and current:
-it replaces "what were we doing?" at the start of each conversation.
+## Current
 
-Update it at the end of a work session. Delete what is finished.
+Six Vue screens cover role selection, customer appointments, booking, garage,
+workshop and inventory. Six shared components live in src/components/.
+The demo uses fictional records in a single tab. The remaining mockups are plans.
+Compose starts Vite automatically. The main branch publishes dist/ through Pages.
 
-## In progress
+## Next up
 
-- TODO: what is being worked on right now, one line each.
+- Review the draft specs and test the role handoff with the course instructor.
+- The author maintains the AI journal and exports actual Toggl time separately.
 
 ## Open questions
 
-- TODO: questions that block or shape the work, with who can answer them.
+Which additional designs should be implemented after Status 1?
 
 ## Rejected proposals
 
-Things the agent proposed and you refused. Writing them here stops the same
-proposal from coming back in the next session.
-
-- TODO: YYYY-MM-DD: the proposal, and why it was refused.
+None recorded.

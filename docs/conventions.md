@@ -1,20 +1,6 @@
 # Conventions
 
-How code is written and committed here. Read this before writing code or
-making a commit.
-
-## Language
-
-Code, comments, commit messages and the files in docs/ are written in English.
-
-## Code style
-
-TODO: the formatter and linter used, and the few rules they do not cover.
-
-## Branches
-
-TODO: for example main is always working; one branch per task, named feature/<short-name>.
-
-## Commit messages
-
-TODO: for example one line in the imperative, under 72 characters: "Add login form validation".
+Write code, comments, commits and documentation in English. Use Romanian UI labels.
+Use JavaScript, Vue 3 single-file components with script setup and Tailwind CSS.
+Keep role navigation in App.vue, screens in src/views/ and repeated UI in src/components/.
+Use two spaces, LF and UTF-8. Use short imperative commit subjects and group related changes.

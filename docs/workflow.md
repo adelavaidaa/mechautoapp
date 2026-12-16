@@ -1,16 +1,14 @@
 # Workflow
 
-How a change gets from an idea to the main branch. Read this before opening a
-pull request or making a release.
+1. Read the relevant mockup and draft or update its spec.
+2. Plan the change and implement it.
+3. Review the diff, run bin/check and exercise the browser checks.
+4. The author records actual work and independent checks in docs/ai-log.md.
+5. Commit related changes together. Review before publishing.
 
-## For each task
+## Deployment
 
-1. Write or update the spec in docs/specs/, starting from docs/specs/TEMPLATE.md.
-2. Ask the agent for a plan first, then for the code.
-3. Read the diff, run the project, run bin/check.
-4. Write what happened in docs/ai-log.md.
-5. Commit, push, open a pull request.
-
-## Releases
-
-TODO: how a version is released or deployed, if the project has that step.
+The Publish MechAuto workflow runs on pushes to main or manual dispatch.
+Select GitHub Actions as the Pages source. The job installs from yarn.lock,
+builds the Vue app and publishes only dist/. Check the run and open the
+[deployed app](https://adelavaidaa.github.io/mechautoapp/) after deployment.

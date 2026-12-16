@@ -1,27 +1,26 @@
 # Testing
 
-How to check that something works. Read this before saying that it does.
+Run `docker compose up -d` and wait for Vite. In PowerShell run `.\bin\check.cmd`.
+In Git Bash or Linux run `bin/check`. The original checks validate AGENTS.md,
+the docs index and pointers. The Docker step runs `docker compose exec -T app yarn build`.
+A warning does not fail the check. Browser tests are separate from this command.
 
-## The quick check
+## Browser walkthrough
 
-```
-bin/check          macOS, Linux, Git Bash
-bin\check.cmd      Windows (cmd or PowerShell)
-```
+Use the demo account conventions in README.md in a fresh tab. Repeat at 375 px
+and 1280 px. Check controls, errors and lists for clipping and horizontal scrolling.
 
-Out of the box, bin/check verifies the agent configuration: AGENTS.md has no
-TODO left and stays short, every document in docs/ has its line in AGENTS.md
-and every line points to a file that exists, CLAUDE.md and
-.github/copilot-instructions.md point to AGENTS.md instead of copying it.
+1. Submit an empty login, try an invalid password, toggle visibility and change roles.
+   Confirm errors, cleared inputs and correct menus after login.
+2. As Client, try the same plate twice in Garaj. Save a distinct car and select it
+   in Programare nouă. Submit an incomplete request, then supply symptoms, service
+   and slot. Check the confirmation. Try the same slot again and check the conflict.
+3. Filter Programările mele by car and check Active and Istoric. Reload and verify
+   the selection of role and saved requests survive. Sign out.
+4. As Mecanic, select Toate datele and search by plate. Open Detalii and verify
+   the symptoms. Claim the request. As Client, verify În lucru without edit controls.
+5. Finish it as Mecanic. Confirm the customer now sees it in Istoric.
+6. In Stocuri as Mecanic and Magaziner, search for FA-204, then an unknown code.
+   Verify the empty state, clear the filter and check stock levels.
 
-When the project has code, add its own checks (lint, tests) at the marked
-place at the end of bin/check, so one command still answers "is it green?".
-
-## Rules
-
-- "Done" is said only after bin/check is green and the behaviour was tried by hand.
-- A failing test is reported, not removed or rewritten to pass.
-
-## Project tests
-
-TODO: how to run all tests, and how to run a single one.
+Use only fictional inputs. Sign out between roles without closing the tab.
