@@ -121,15 +121,12 @@ done
 [ "$warnings" -eq "$before" ] && ok "no TODO left in docs/"
 
 # --- Project checks -----------------------------------------------------------
-# When the project has code, run its own checks here, so that one command still
-# answers "is it green?". Example for a project that runs in Docker:
-#
-#   echo "Project"
-#   if docker compose exec -T app yarn run check; then
-#     ok "lint and tests"
-#   else
-#     fail "lint or tests"
-#   fi
+echo "Project"
+if docker compose exec -T app yarn build; then
+  ok "Vite build"
+else
+  fail "Vite build failed. Check the app container and build output above."
+fi
 
 # --- Result -------------------------------------------------------------------
 echo
